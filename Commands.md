@@ -74,6 +74,39 @@ List of the commands the bot uses(alternatively you can do ^help)
 
 ^volume Set the volume, 1% - 150%.
 
+***
+**Bank:**
+
+^bankset Base command for bank settings.
+
+***
+**Cleanup:**
+
+^cleanup Base command for deleting messages.
+^purge <amount of messages> Allows for a staff member to purge a mass amount of messages
+
+***
+**Core:**
+
+^autoimmune Server settings for immunity from automated actions.
+
+^command Manage the bot's commands and cogs.
+
+^contact Sends a message to the owner.
+
+^dm Sends a DM to a user.
+
+^info Shows info about Galactic.
+
+^localallowlist Server specific allowlist management commands.
+
+^localblocklist Server specific blocklist management commands.
+
+^servers Lists the servers Galactic is currently in.
+
+^set Changes Galactic's settings.
+
+
 
 ***
 IN PROGRESS                       
