@@ -133,7 +133,81 @@ List of the commands the bot uses(alternatively you can do ^help)
 
 ^invite Send personalized invite for the bot.
 
+***
+**Filter:**
 
+^filter - Base command to add or remove words from the server filter
+
+^filterset - Base command to manage filter settings.
+
+***
+**General:**
+
+^8 Ask 8 ball a question.
+
+^choose Choose between multiple options.
+
+^flip Flip a coin... or a user.
+
+^lmgtfy Create a lmgtfy link.
+
+^roll Roll a random number.
+
+^rps Play Rock Paper Scissors.
+
+^serverinfo Show server information.
+
+^stopwatch Start or stop the stopwatch.
+
+^urban Search the Urban Dictionary.
+
+***
+**Image:**
+
+^gif Retrieve the first search result from Giphy.
+
+^gifr Retrieve a random GIF from a Giphy search.
+
+^giphycreds Explains how to set GIPHY API tokens.
+
+^imgur Retrieve pictures from Imgur.
+
+^imgurcreds Explain how to set imgur API tokens.
+
+***
+**Mod:**
+
+^ban Ban a user from this server and optionally delete days of messages
+
+^kick Kick a user.
+
+^massban Mass bans user(s) from the server.
+
+^modset Manage server administration settings.
+
+^movedeletedelay Move deletedelay settings to core
+
+^moveignoredchannels Move ignored channels and servers to core
+
+^names Show previous names and nicknames of a user.
+
+^rename Change a user's nickname.
+
+^slowmode Changes channel's slowmode setting.
+
+^softban Kick a user and delete 1 day's worth of their messages.
+
+^tempban Temporarily ban a user from this server.
+
+^unban Unban a user from this server.
+
+^userinfo Show information about a user.
+
+^voiceban Ban a user from speaking and listening in the server's voice channel
+
+^voicekick Kick a member from a voice channel.
+
+^voiceunban Unban a user from speaking and listening in the server
 
 
 
