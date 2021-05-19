@@ -106,6 +106,35 @@ List of the commands the bot uses(alternatively you can do ^help)
 
 ^set Changes Galactic's settings.
 
+^uptime Shows Galactic's uptime.
+
+***
+**DisboardReminder:**
+
+^bumpreminder Set a reminder to bump on Disboard.
+
+***
+**Economy:**
+
+^bank Base command to manage the bank.
+
+^economyset Base command to manage Economy settings.
+
+^leaderboard Print the leaderboard.
+
+^payday Get some free currency.
+
+^payouts Show the payouts for the slot machine.
+
+^slot Use the slot machine.
+
+***
+**EmbedInvite:**
+
+^invite Send personalized invite for the bot.
+
+
+
 
 
 ***
