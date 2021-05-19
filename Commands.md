@@ -1,4 +1,5 @@
-List of the commands the bot uses(alternatively you can do ^help)
+### Note: Commands may be added from time to time
+**List of the commands the bot uses(alternatively you can do ^help)**
 
 **Admin:**
 
