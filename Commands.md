@@ -66,6 +66,14 @@ List of the commands the bot uses(alternatively you can do ^help)
 
 ^sing Make Galactic sing one of their songs.
 
+^skip Skip to the next track, or to a given track number.
+
+^stop Stop playback and clear the queue.
+
+^summon Summon the bot to a voice channel.
+
+^volume Set the volume, 1% - 150%.
+
 
 ***
 IN PROGRESS                       
