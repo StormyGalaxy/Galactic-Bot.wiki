@@ -209,7 +209,113 @@ List of the commands the bot uses(alternatively you can do ^help)
 
 ^voiceunban Unban a user from speaking and listening in the server
 
+***
+**ModLog:**
 
+^case Show the specified case.
+
+^casesfor Display cases for the specified member.
+
+^listcases List cases for the specified member.
+
+^modlogset Manage modlog settings.
+
+^reason Specify a reason for a modlog case.
 
 ***
-IN PROGRESS                       
+**Mutes:**
+
+^activemutes Displays active mutes on this server.
+
+^mute Mute users.
+
+^mutechannel Mute a user in the current text channel.
+
+^muteset Mute settings.
+
+^unmute Unmute users.
+
+^unmutechannel Unmute a user in this channel.
+
+^voicemute Mute a user in their current voice channel.
+
+^voiceunmute Unmute a user in their current voice channel.
+
+***
+**Raffle:**
+
+^raffle Raffle group command
+
+^setraffle Set Raffle group command
+
+***
+**Reports:**
+
+^report Send a report.
+
+^reportset Manage Reports.
+
+***
+**Shop:**
+
+^inventory Displays your purchased items.
+
+^setshop Shop Settings group command
+
+^shop Shop group command
+
+***
+**SimpleEmbed:**
+
+^sendembed Send an embed.
+
+***
+**Streams:**
+
+^picarto Check if a Picarto channel is live.
+
+^smashcast Check if a smashcast channel is live.
+
+^streamalert Manage automated stream alerts.
+
+^streamset Manage stream alert settings.
+
+^twitchstream Check if a Twitch channel is live.
+
+^youtubestream Check if a YouTube channel is live.
+
+***
+**Ticketer:**
+
+^ticket Manage a ticket.
+
+^ticketer All ticketer settings.
+
+***
+**Trivia:**
+
+^trivia Start trivia session on the specified category.
+
+^triviaset Manage Trivia settings.
+
+***
+**Warnings:**
+
+^actionlist List all configured automated actions for Warnings.
+
+^mywarnings List warnings for yourself.
+
+^reasonlist List all configured reasons for Warnings.
+
+^unwarn Remove a warning from a user.
+
+^warn Warn the user for the specified reason.
+
+^warnaction Manage automated actions for Warnings.
+
+^warnings List the warnings for the specified user.
+
+^warningset Manage settings for Warnings.
+
+^warnreason Manage warning reasons.
+***
