@@ -8,7 +8,10 @@
 
 # Commands
 
+[Premium Commands](https://github.com/StormyGalaxy/Galactic-Bot/wiki/Premium-Commands)
+
 [Commands](https://github.com/StormyGalaxy/Galactic-Bot/wiki/Commands)
+
 
 # FAQ and Support
 
