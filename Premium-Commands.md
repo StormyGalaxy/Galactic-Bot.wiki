@@ -1,7 +1,6 @@
 ### Note: Commands may be added from time to time
-**List of the commands the bot uses(alternatively you can do g^help _^help for premium_)**
 
-_Some of these commands are for premium, prefix's down below are from the premium bot!_
+**List of the commands the bot uses**
 
 **Admin:**
 
