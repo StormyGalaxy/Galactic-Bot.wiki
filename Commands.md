@@ -1,4 +1,4 @@
-# Use g^help to see all commands
+## Use g^help to see all commands
 
 _Note: Prefix is g^_
 
