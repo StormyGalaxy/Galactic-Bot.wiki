@@ -16,3 +16,15 @@
 **Q:** I found a bug when using the bot. Where do I report it?
 
 **A:** You can report it under issues on this respiratory
+
+***
+**Q:** Can I get the premium version for free?
+
+**A:** No, you can get premium for 1-5 months(i decide) by voting for my bot 10+ times(all together, including ones from other sites.)
+
+***
+**Q:** How do I invite the premium bot?
+
+**A:** You let me know once you paid for it(via the Sponsor button above), and I will send you the link.
+
+***
