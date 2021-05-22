@@ -1,0 +1,1 @@
+Galactic is a multipurpose bot that can do all the little things! It can automod, moderation, music, counting, economy, you name it! With constant updates, you will not regret adding it! I am always active on my support server if you ever need help! 
