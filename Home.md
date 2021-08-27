@@ -1,2 +1,1 @@
-Welcome to the Galactic Bot wiki!
-Check the right hand side for more info
+# **HEY!** The wiki is slowly being moved over to [Galactic Bot Docs](https://galactic-bot.readthedocs.io)!
